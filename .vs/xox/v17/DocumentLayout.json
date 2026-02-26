@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ELMA\\source\\repos\\xox\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|C:\\Users\\ELMA\\source\\repos\\xox\\xox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|solutionrelative:xox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|C:\\Users\\ELMA\\source\\repos\\xox\\xox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|solutionrelative:xox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|c:\\users\\elma\\source\\repos\\xox\\xox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|solutionrelative:xox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|C:\\Users\\ELMA\\source\\repos\\xox\\xox\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B09A1D3E-3757-42E0-98B8-5C3BDD666947}|xox\\xox.csproj|solutionrelative:xox\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Form1.cs",
+              "RelativeDocumentMoniker": "xox\\Form1.cs",
+              "ToolTip": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "xox\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T09:38:42.249Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Program.cs",
+              "RelativeDocumentMoniker": "xox\\Program.cs",
+              "ToolTip": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Program.cs",
+              "RelativeToolTip": "xox\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T11:52:21.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "xox\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Form1.Designer.cs",
+              "RelativeToolTip": "xox\\Form1.Designer.cs",
+              "ViewState": "AgIAALABAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T11:52:05.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Form1.cs",
+              "RelativeDocumentMoniker": "xox\\Form1.cs",
+              "ToolTip": "C:\\Users\\ELMA\\source\\repos\\xox\\xox\\Form1.cs",
+              "RelativeToolTip": "xox\\Form1.cs",
+              "ViewState": "AgIAAE8BAAAAAAAAAAAiwHIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T15:02:54.03Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
